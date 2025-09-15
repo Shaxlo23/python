@@ -1,0 +1,10 @@
+print("Name: Shahlo")
+print("Surname: Erkinova")
+print("Age: 12")
+print("Birthday: 23 of August")
+print("Place: Uchuvchilar shaharchasi,59")
+print("Hobby: Listening music")
+print("Ice cream: Chocolate")
+print("Weather: Rainy")
+print("From: Uzbekistan")
+
